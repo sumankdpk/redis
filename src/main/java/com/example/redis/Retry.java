@@ -6,8 +6,6 @@ public class Retry {
     public void printTest() {
         System.out.println("Yes Printing");
         System.out.println("Yes Printing");
-        System.out.println("Yes Printing");
-        System.out.println("Yes Printing");
     }
 
     public String printTestt() {
